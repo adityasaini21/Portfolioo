@@ -235,9 +235,9 @@ const PROJECTS = [
 
 
   {
-  title: 'ChemKart',
+  title: 'NuKlean App',
   description: 'Cross-platform mobile application for a chemical products business featuring product catalog management, category browsing, cart system, order management, and admin controls with a modern user-friendly UI *In Progress*',
-  tags: ['Flutter', 'Dart', 'Spring Boot', 'PostgreSQL', 'REST API', 'JWT Authentication'],
+  tags: ['Flutter', 'Java', 'Spring Boot', 'PostgreSQL', 'REST API', 'JWT Authentication'],
   github: 'https://github.com/adityasaini21/cleaningbackend.git',
   demo: 'https://github.com/adityasaini21'
 },
