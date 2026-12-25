@@ -239,7 +239,7 @@ const PROJECTS = [
   description: 'Cross-platform mobile application for a chemical products business featuring product catalog management, category browsing, cart system, order management, and admin controls with a modern user-friendly UI *In Progress*',
   tags: ['Flutter', 'Java', 'Spring Boot', 'PostgreSQL', 'REST API', 'JWT Authentication'],
   github: 'https://github.com/adityasaini21/cleaningbackend.git',
-  demo: 'https://github.com/adityasaini21'
+  demo: 'https://play.google.com/store/search?q=nuklean&c=apps&hl=en_IN'
 },
 
   {
